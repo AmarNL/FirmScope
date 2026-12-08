@@ -1,5 +1,7 @@
 # FirmScope
 
+> **Guide & Preview:** [amarnl.github.io/guides/firmscope.html](https://amarnl.github.io/guides/firmscope.html) · **Hub:** [amarnl.github.io](https://amarnl.github.io/)
+
 > **Status:** v0.1.0 Working CLI (Pure Python 3.12 stdlib, zero external dependencies)
 
 Cross-platform firmware triage CLI for analyzing firmware images and extracted filesystems for entropy, magic signatures, embedded secrets/URLs/keys, and ELF hardening flags.
